@@ -1392,14 +1392,21 @@ ol {
   text-decoration: none;
 }
 
-/* Los datos de contacto son enlaces dentro de una frase ("Teléfono +56 9…").
-   Suben a 44 px de alto sin estirar el pie: como caja en línea, el margen
-   negativo descuenta de la línea el aire que agrega el blanco de toque. */
+/* Los datos de contacto son enlaces dentro de una frase ("Teléfono +56 9…")
+   y suben a 44 px de alto. Antes llevaban margin-block: -10px para no estirar
+   el pie, pero eso montaba las cajas: el WhatsApp y el tel: quedaban uno
+   encima del otro 16 px, y tocar el número de WhatsApp abría el teléfono
+   (QA-011). Ahora cada línea ocupa sus 44 px, sin solaparse. */
 .pie__bloque .enlace {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  margin-block: -10px;
+}
+
+/* Ya miden 44 px por sí mismos: la capa de .enlace::after los estiraría
+   10 px más hacia arriba y hacia abajo, encima de la línea vecina. */
+.pie__bloque .enlace::after {
+  content: none;
 }
 
 .pie__enlaces a:hover {
