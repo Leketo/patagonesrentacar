@@ -14,6 +14,6 @@ export default defineConfig({
   // noindex y la canónica apuntando a la nueva. Lo prolijo sigue siendo el 301
   // en Nginx; si alguna vez se configura, esta entrada se puede sacar.
   redirects: {
-    '/flota/renault-duster-2019': '/flota/renault-duster-2018',
+    '/flota/renault-duster-2019': '/flota/renault-duster-2018/',
   },
 });

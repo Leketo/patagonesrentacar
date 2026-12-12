@@ -72,13 +72,13 @@ export const fleet: Car[] = [
     year: 2017,
     type: 'SUV 4x4',
     seats: 5,
-    transmission: 'Automática',
+    transmission: 'Mecánica',
     price: 70000,
     photo: suzukiGrandNomade,
-    photoAlt: 'Suzuki Grand Nomade 2017 café, de tres cuartos, sobre gravilla',
+    photoAlt: 'Suzuki Grand Nomade 2017 negro, de frente, con defensa delantera',
     // Dejó de ser "la 4x4 de la flota" cuando entró el Colorado, que también
     // lo es. Lo que sigue siendo cierto y la distingue: es la SUV 4x4.
-    bestFor: 'SUV 4x4 automática: la mejor opción para ripio y Base Torres.',
+    bestFor: 'SUV 4x4: la mejor opción para ripio y Base Torres.',
   },
   {
     slug: 'kia-sorento-2011',
