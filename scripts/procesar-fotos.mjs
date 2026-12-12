@@ -85,6 +85,21 @@ const trabajos = [
     encuadre: { x: 140, y: 0, ancho: 1074, alto: 716 },
     tapar: [{ x: 68, y: 534, ancho: 160, alto: 114 }],
   },
+  // El Suzuki llego con foto propia el 12-12-2026: 1204x1600, vertical, de
+  // frente, negro y con defensa delantera. Reemplaza a la vieja (cafe, de
+  // tres cuartos, 640x427), que vivia en src/fotos-originales/ y se borro.
+  // 3:2 a todo el ancho son 1204x803; desde y=530 el techo entra completo y
+  // abajo entra la sombra. No se ve ninguna persona; la patente se lee
+  // entera, asi que va pixelada. Su rectangulo se midio sobre la foto: la
+  // placa va de x 530 a 736 e y 513 a 584 ya encuadrada, y se tapa con unos
+  // pixeles de margen para que no asome el borde ni la linea "CHILE".
+  {
+    origen: 'WhatsApp Image 2026-12-11 at 16.34.01.jpeg',
+    destino: 'flota/suzuki-grand-nomade.jpg',
+    nota: 'Suzuki de frente, con defensa. 3:2 a todo el ancho desde y=530. Patente pixelada.',
+    encuadre: { x: 0, y: 530, ancho: 1204, alto: 803 },
+    tapar: [{ x: 524, y: 506, ancho: 220, alto: 84 }],
+  },
   {
     origen: 'WhatsApp Image 2026-11-13 at 14.12.48.jpeg',
     destino: 'flota/kia-sorento.jpg',
@@ -108,18 +123,11 @@ const yaEnRepo = [
     nota: 'Subaru de frente, en Puerto Natales. Encuadrada 3:2.',
     encuadre: { x: 0, y: 60, ancho: 1200, alto: 800 },
   },
-  {
-    origen: path.join(raiz, 'src', 'fotos-originales', 'suzuki-grand-nomade.jpg'),
-    destino: 'flota/suzuki-grand-nomade.jpg',
-    nota: 'Se recorta gravilla de abajo, no cielo de arriba: el techo llega al borde. Patente pixelada.',
-    encuadre: { x: 0, y: 0, ancho: 640, alto: 427 },
-    // Fue la unica patente que hubo que tapar hasta que llego la foto nueva
-    // del Duster, que tambien trae la suya legible. En el Subaru no hay
-    // patente delantera y en la panoramica viene tapada desde el original. El
-    // original de ../img y el de src/fotos-originales/ no se tocan: lo que se
-    // pixela es la copia publicada.
-    tapar: [{ x: 93, y: 203, ancho: 70, alto: 52 }],
-  },
+  // Aqui estaba el Suzuki, con una foto de 640x427 que ya venia en el repo.
+  // Desde el 12-12-2026 sale de ../img con foto propia: su entrada esta mas
+  // arriba. El original viejo se borro del repo; queda en el historial.
+  // Los originales de ../img nunca se tocan: lo que se pixela es la copia
+  // publicada.
   // Aqui estaba el Duster, que se armaba con una foto de 300x168 (la peor de
   // todas, 252 px de ancho ya encuadrada). El dueno mando fotos propias y de
   // buen tamano, asi que ahora sale de ../img como las demas: su entrada esta
